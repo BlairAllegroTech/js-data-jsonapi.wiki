@@ -1,7 +1,7 @@
 #js-data-jsonapi
 
-##JsonApi Data Adapter for [js-data](www.js-data.io) 
-Is an adapter for the popular [js-data](www.js-data.io) library that enables js-data to communicate witha a JsonApi compliant server implementing the [JsonApi Protocol](http://jsonapi.org/).
+##JsonApi Data Adapter for [js-data](http://www.js-data.io) 
+Is an adapter for the popular [js-data](http://js-data.io) library that enables js-data to communicate witha a JsonApi compliant server implementing the [JsonApi Protocol](http://jsonapi.org/).
 
 It ties:
 * JsonApi **types** <--> js-data **resources**
