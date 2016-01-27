@@ -4,8 +4,8 @@
 Is an adapter for the popular [js-data](www.js-data.io) library that enables js-data to communicate witha a JsonApi compliant server implementing the [JsonApi Protocol](http://jsonapi.org/).
 
 It ties:
-* JsonApi types <--> js-data resource
-* JsonApi relations <--> js-data **toOne**, **toMany** Relationships
+* JsonApi **types** <--> js-data **resources**
+* JsonApi **relationships** <--> js-data **toOne**, **toMany** Relationships
 * Derives js-data **parent** relationships from JsonApi data
 
 JsonApi embraces the principles of [HATEOAS](https://en.wikipedia.org/wiki/HATEOAS). It enforces standards for describing data relationships that enable us to refer to relationships by name and to not need to be concerned with the actual url that the related resource exists at on the server. This is great as the server can server any arbitrary url containing whatever structure and parameter extensions and a client application can just use it without having to understand the details of the url but instead just the resource that it servers.
