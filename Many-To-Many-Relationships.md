@@ -9,8 +9,8 @@ We have chosen to represent **manyToMany** relationships via a joining table whi
 In order for the adapter to detect that a relationship should be represented as a **manyToMany** and not the default **oneToMany** additional meta data was added to the js-data resource configuration which describes the **manyToMany** relationship. 
 ```js
  meta: {
-       // Tells adapter that this is a joining table to person used for many to many relations
-        article_person : { type: 'person', joinType: 'article_to_person' }
+       // Tells adapter that this is a joining table to person used for the many to many relationship
+        authors: { type: 'person', joinType: 'article_person' }
 }
 ```
 This additional configuration is required at each end of the **manyToMany** so that behind the scenes this adapter can transparently create and populate this joining data. This joining table should be considered an implementation detail in much the same way that a database ORM tool such as NHibernate might. With an ORM if we configure a relationship as a **manyToMany** the ORM will automatically create the relational database structure to represent this relationship behind the scenes which would typically include a joining table.
